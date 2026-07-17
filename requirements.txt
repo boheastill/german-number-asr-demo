@@ -1,0 +1,5 @@
+vosk>=0.3.45
+numpy>=1.26
+piper-tts>=1.2      # only needed to regenerate samples/
+onnxruntime>=1.17   # piper backend
+matplotlib>=3.8     # only for docs/accuracy.png
