@@ -82,4 +82,4 @@ MIT.
 
 ---
 
-**Author**: [Bohea](https://boheastill.com) — independent industrial software engineer (Shenzhen). Operator HMIs · device integration · machine data into your customer's ERP. More runnable demos & engineering notes on the site.
+**Need reliable on-device / noisy-environment speech recognition for a dedicated workflow?** I build constrained offline ASR pipelines and hardware-facing prototypes with measured benchmarks before you commit. **[3-day Feasibility Sprint ($750)](https://boheastill.com/sprint/?r=gh-german-asr)** · **[hi@boheastill.com](mailto:hi@boheastill.com)** · **[boheastill.com](https://boheastill.com/?r=gh-german-asr)**
